@@ -1,0 +1,408 @@
+/* body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+}
+
+header {
+    background-color: #ff5e5e;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.language-selector button {
+    margin-left: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+main {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.products-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    width: 250px;
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.btn,
+.product-card button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #ff5e5e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    margin-top: 40px;
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+}
+
+/* body {
+    background-color: #2b0f3f;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px,
+            transparent 1px);
+    background-size: 4px 4px;
+} */
+
+/* body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #2b0f3f, #4a145a);
+} */
+
+/* === HEADER === */
+header {
+    position: relative;
+    background-color: darkred;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 20% 30%, rgba(103, 0, 0, 0.482), transparent 40%),
+        radial-gradient(circle at 80% 20%, rgba(67, 0, 0, 0.598), transparent 45%),
+        radial-gradient(circle at 60% 70%, rgba(88, 0, 0, 0.71), transparent 40%),
+        linear-gradient(135deg, #1a0728, #430656);
+}
+
+/* header {
+    position: relative;
+    background:
+        radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.12), transparent 40%),
+        radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.08), transparent 45%),
+        radial-gradient(circle at 60% 70%, rgba(255, 255, 255, 0.1), transparent 40%),
+        linear-gradient(135deg, #2b0f3f, #4a145a);
+    overflow: hidden;
+} */
+
+/* Блёстки */
+header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(white 1px, transparent 1px);
+    background-size: 10px 10px;
+    opacity: 0.3;
+    /* animation: sparkle 3s linear infinite; */
+    pointer-events: none;
+}
+
+@keyframes sparkle {
+    0% {
+        background-position: 0 0;
+    }
+
+    100% {
+        background-position: 100px 100px;
+    }
+}
+
+/* Бантик */
+header::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 60px;
+    height: 60px;
+    /* background: red; */
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    z-index: 10;
+
+    inset: 0;
+    background-image:
+        radial-gradient(darkred 1px, transparent 1px);
+    background-size: 3px 3px;
+    opacity: 0.25;
+    pointer-events: none;
+}
+
+/* header::after {
+    content: "";
+    position: absolute;
+
+} */
+
+/* Ленты бантика */
+.ribbon-left,
+.ribbon-top,
+.ribbon-right,
+.ribbon-bottom {
+    position: absolute;
+    background-color: rgb(116, 0, 0);
+    z-index: 5;
+}
+
+.ribbon-left {
+    top: 0;
+    left: 0;
+    /* width: 20px; */
+    height: 100%;
+}
+
+.ribbon-top {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 20px;
+}
+
+.ribbon-right {
+    top: 0;
+    right: 0;
+    /* width: 20px; */
+    height: 100%;
+}
+
+.ribbon-bottom {
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 20px;
+}
+
+/* Навигация */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.language-selector button {
+    margin-left: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+/* === MAIN === */
+main {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* === PRODUCTS GRID === */
+.products-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    width: 250px;
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.btn,
+.product-card button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: darkred;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn:hover,
+.product-card button:hover {
+    background-color: red;
+}
+
+/* === FOOTER === */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    margin-top: 40px;
+}
+
+
+/* .img {
+    background-color: #2b0f3f;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px,
+            transparent 1px);
+    background-size: 4px 4px;
+} */
+
+
+
+
+
+
+
+/* 
+.bow {
+    display: block;
+    margin: 20px auto;
+    transform-origin: center bottom;
+    animation: swing 2s infinite ease-in-out;
+}
+
+@keyframes swing {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(5deg);
+    }
+
+    50% {
+        transform: rotate(0deg);
+    }
+
+    75% {
+        transform: rotate(-5deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+} */
+
+
+
+header {
+    position: relative;
+    height: 300px;
+    background: linear-gradient(135deg, #1c0000, #730000);
+    overflow: hidden;
+}
+
+/* .bg-text {
+    position: absolute;
+    top: 50%;
+    right: -40%;
+    transform: translateY(-50%);
+    font-size: 140px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: rgba(255, 255, 255, 0.06);
+    white-space: nowrap;
+    animation: textMove 20s linear infinite;
+    pointer-events: none;
+    user-select: none;
+}
+
+@keyframes textMove {
+    from {
+        transform: translate(-0%, -50%);
+    }
+
+    to {
+        transform: translate(140%, -50%);
+    }
+} */
+
+
+.bg-text {
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    transform: translateY(-50%);
+    font-size: 140px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: rgba(209, 26, 26, 0.18);
+    white-space: nowrap;
+    animation: textMove 30s linear infinite;
+    pointer-events: none;
+    user-select: none;
+}
+
+@keyframes textMove {
+    from {
+        transform: translate(0, -50%);
+    }
+
+    to {
+        transform: translate(-200%, -50%);
+    }
+}

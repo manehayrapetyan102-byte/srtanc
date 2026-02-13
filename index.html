@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="hy">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Սրտանց - Главная</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Сюда вставляем CSS-анимацию для бантика */
+        .bow {
+            display: block;
+            margin: 20px auto;
+            transform-origin: center bottom;
+            animation: swing 2s infinite ease-in-out;
+        }
+
+        @keyframes swing {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            25% {
+                transform: rotate(5deg);
+            }
+
+            50% {
+                transform: rotate(0deg);
+            }
+
+            75% {
+                transform: rotate(-5deg);
+            }
+
+            100% {
+                transform: rotate(0deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1 id="site-title">Սրտանց</h1>
+        <div class="bg-text">Սրտանց</div>
+
+
+        <!-- <img src="images.png" alt="" class="bow"> -->
+
+
+        <!-- Сюда вставляем бантик -->
+        <svg class="bow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="80" height="80">
+            <defs>
+                <radialGradient id="grad" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#ff4d4d" />
+                    <stop offset="100%" stop-color="#b30000" />
+                </radialGradient>
+                <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+                    <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.4" />
+                </filter>
+            </defs>
+            <g filter="url(#shadow)">
+                <path d="M10,30 C0,10 20,10 20,30 S10,50 10,30" fill="url(#grad)" />
+                <path d="M54,30 C64,10 44,10 44,30 S54,50 54,30" fill="url(#grad)" />
+                <rect x="24" y="28" width="16" height="8" fill="url(#grad)" rx="3" ry="3" />
+            </g>
+        </svg>
+
+
+        <div class="ribbon-left"></div>
+        <div class="ribbon-top"></div>
+        <div class="ribbon-right"></div>
+        <div class="ribbon-bottom"></div>
+        <nav>
+            <ul>
+                <li><a href="index.html" data-key="home">Գլխավոր</a></li>
+                <li><a href="products.html" data-key="products">Նվերներ</a></li>
+                <li><a href="about.html" data-key="about">Մեր մասին</a></li>
+            </ul>
+        </nav>
+        <div class="language-selector">
+            <button onclick="setLanguage('hy')">Հայ</button>
+            <button onclick="setLanguage('ru')">RU</button>
+            <button onclick="setLanguage('en')">EN</button>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2 data-key="welcome">Բարի գալուստ Սրտանցին!</h2>
+            <p data-key="intro">Մեր կայքը նախատեսված է հատուկ նվերների համար: Ընտրեք և պատվիրեք հեշտությամբ:</p>
+            <a href="products.html" class="btn" data-key="shop-now">Գնել հիմա</a>
+        </section>
+    </main>
+
+    <footer>
+        <footer class="site-footer">
+            <div class="footer-content">
+                <div class="footer-item">📞 077 03 88 30</div>
+                <div class="footer-item">✉️ manehayrapetyan102@gmail.com</div>
+            </div>
+        </footer>
+        <p data-key="footer-text">© 2026 Սրտանց. Ամեն իրավունք պաշտպանված է։</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="hy">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Սրտանց - Նվերներ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1 id="site-title">Սրտանց</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" data-key="home">Գլխավոր</a></li>
+                <li><a href="products.html" data-key="products">Նվերներ</a></li>
+                <li><a href="about.html" data-key="about">Մեր մասին</a></li>
+            </ul>
+        </nav>
+        <div class="language-selector">
+            <button onclick="setLanguage('hy')">Հայ</button>
+            <button onclick="setLanguage('ru')">RU</button>
+            <button onclick="setLanguage('en')">EN</button>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2 data-key="products-title">Նվերներ</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="gift1.jpg" alt="Gift 1">
+                    <h3 data-key="gift1">Աղջկա փաթեթ</h3>
+                    <p data-key="gift1-desc">Սիրելի նվեր՝ գեղեցիկ փաթեթավորմամբ</p>
+                    <button data-key="order">Պատվիրել</button>
+                </div>
+                <div class="product-card">
+                    <img src="gift2.jpg" alt="Gift 2">
+                    <h3 data-key="gift2">Տղայի փաթեթ</h3>
+                    <p data-key="gift2-desc">Հիանալի նվեր յուրաքանչյուր տղայի համար</p>
+                    <button data-key="order">Պատվիրել</button>
+                </div>
+                <!-- Можно добавить больше подарков -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p data-key="footer-text">© 2026 Սրտանց. Ամեն իրավունք պաշտպանված է։</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

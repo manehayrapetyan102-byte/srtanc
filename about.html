@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="hy">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Սրտանց - Մեր մասին</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1 id="site-title">Սրտանց</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" data-key="home">Գլխավոր</a></li>
+                <li><a href="products.html" data-key="products">Նվերներ</a></li>
+                <li><a href="about.html" data-key="about">Մեր մասին</a></li>
+            </ul>
+        </nav>
+        <div class="language-selector">
+            <button onclick="setLanguage('hy')">Հայ</button>
+            <button onclick="setLanguage('ru')">RU</button>
+            <button onclick="setLanguage('en')">EN</button>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2 data-key="about-title">Մեր մասին</h2>
+            <p data-key="about-text">Սրտանցը ստեղծվել է այն մարդկանց համար, ովքեր ցանկանում են նվերներ մատուցել սիրով:
+                Մեր նպատակը սրտանց և հիշարժան նվերներ առաջարկելն է:</p>
+        </section>
+    </main>
+
+    <footer>
+        <p data-key="footer-text">© 2026 Սրտանց. Ամեն իրավունք պաշտպանված է։</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
